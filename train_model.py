@@ -68,4 +68,3 @@ print("ResumeIQ Model Trained Successfully!")
 print("Available Categories:")
 print(df["role"].unique())
 
-
